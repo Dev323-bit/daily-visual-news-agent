@@ -2,7 +2,7 @@
 
 A phone-ready, Pinterest/Instagram-style AI news feed built with **Python**, **Streamlit**, and the **Google Gemini API**. It pulls live articles across **28 topics**, extracts article thumbnails, and uses Gemini to generate punchy 1-liner captions explaining why each story matters.
 
-> **Live Demo:** *(Paste your Streamlit Cloud link here once deployed)*
+> **Live Demo:** (https://daily-visual-news-agent-nfunoki7shydocmafbasv2.streamlit.app/)
 
 ---
 
